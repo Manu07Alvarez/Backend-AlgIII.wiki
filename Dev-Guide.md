@@ -29,4 +29,3 @@ como este: ![image](https://github.com/user-attachments/assets/10ce63fd-ca37-47a
 4. Siguiente eligen el contenedor expressjs y esperan a que se termine de descargar todo.
 
 ![image](https://github.com/user-attachments/assets/603767eb-aeac-46f1-b2ba-09739afe148a)
-
