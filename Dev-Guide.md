@@ -3,13 +3,13 @@
 ## Iniciar Contenedores
 _Los siguientes pasos requieren que este abierto Docker Desktop_
 
-1. https://github.com/Manu07Alvarez/containerprojects Entran y van a release de ahi descargan el .zip que se llama ExpressJsPostgre.
+1. https://github.com/Manu07Alvarez/containerprojects Entran y van a release de ahi descargan el .zip que se llama ExpressJsContainers.
 
 2. Descomprimir el archivo .zip y entrar a la carpeta creada.
 
 3. Abrir una terminal en la carpeta y ejecutar el comando 
 ```bash
-docker compose -f compose.ExpressJsWithPostgreSQL.yml up
+docker compose -f compose.ExpressJsWithMySQL.yml up
 ```
 ##  Programar sobre Contenedores
 _Los siguientes pasos requieren que este abierto Docker Desktop Y Los contenedores iniciados_
